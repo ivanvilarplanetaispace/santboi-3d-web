@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","nota":"Avisos del Ayuntamiento. Cada aviso es un Feature Point con properties: tipo (obras|corte|mercado|evento|otros), titulo, descripcion, lugar, desde, hasta (ISO 8601).","features":[]}

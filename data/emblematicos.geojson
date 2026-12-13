@@ -1,0 +1,1958 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "fuente": "OpenStreetMap (ODbL) + Wikidata (CC0) / Wikimedia Commons",
+  "generado": "2026-12-12T13:06:07.156Z"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.043231,
+     41.347648
+    ]
+   },
+   "properties": {
+    "id": "ajuntament",
+    "nombre": "Ajuntament de Sant Boi de Llobregat",
+    "tipo": "Ayuntamiento",
+    "descripcion": "Casa consistorial, en la plaza del Ajuntament, en el centro histórico.",
+    "laser": true,
+    "osm": "way/463986553",
+    "osmNombre": "Ajuntament de Sant Boi de Llobregat",
+    "wikidata": null,
+    "web": "https://www.santboi.cat/",
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "003 Ajuntament de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/003%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/003%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A003_Ajuntament_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 1
+     },
+     {
+      "titulo": "002 Ajuntament de Sant Boi de Llobregat, pl. de la Vila - av. Maria Girona",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/002%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat%2C%20pl.%20de%20la%20Vila%20-%20av.%20Maria%20Girona.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/002%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat%2C%20pl.%20de%20la%20Vila%20-%20av.%20Maria%20Girona.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A002_Ajuntament_de_Sant_Boi_de_Llobregat%2C_pl._de_la_Vila_-_av._Maria_Girona.jpg",
+      "distancia": 1
+     },
+     {
+      "titulo": "001 Ajuntament de Sant Boi de Llobregat, façana av. Maria Girona",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/001%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat%2C%20fa%C3%A7ana%20av.%20Maria%20Girona.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/001%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat%2C%20fa%C3%A7ana%20av.%20Maria%20Girona.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A001_Ajuntament_de_Sant_Boi_de_Llobregat%2C_fa%C3%A7ana_av._Maria_Girona.jpg",
+      "distancia": 1
+     },
+     {
+      "titulo": "005 Ajuntament de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/005%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/005%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A005_Ajuntament_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 1
+     },
+     {
+      "titulo": "Tibidabo desde Hospital San Joan de Deu de Sant Boi - panoramio",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Tibidabo%20desde%20Hospital%20San%20Joan%20de%20Deu%20de%20Sant%20Boi%20-%20panoramio.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Tibidabo%20desde%20Hospital%20San%20Joan%20de%20Deu%20de%20Sant%20Boi%20-%20panoramio.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATibidabo_desde_Hospital_San_Joan_de_Deu_de_Sant_Boi_-_panoramio.jpg",
+      "distancia": 31
+     },
+     {
+      "titulo": "Ermita de San Ramón (Sant Boi de Llobregat) - panoramio",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20San%20Ram%C3%B3n%20(Sant%20Boi%20de%20Llobregat)%20-%20panoramio.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20San%20Ram%C3%B3n%20(Sant%20Boi%20de%20Llobregat)%20-%20panoramio.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AErmita_de_San_Ram%C3%B3n_(Sant_Boi_de_Llobregat)_-_panoramio.jpg",
+      "distancia": 31
+     },
+     {
+      "titulo": "01 Plaça de l'Ajuntament i Casa de la Vila (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/01%20Pla%C3%A7a%20de%20l'Ajuntament%20i%20Casa%20de%20la%20Vila%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/01%20Pla%C3%A7a%20de%20l'Ajuntament%20i%20Casa%20de%20la%20Vila%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A01_Pla%C3%A7a_de_l'Ajuntament_i_Casa_de_la_Vila_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 33
+     },
+     {
+      "titulo": "017 Carrer de l'Alou, 34 (Sant Boi de Llobregat), al fons el Casal Parroquial",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/017%20Carrer%20de%20l'Alou%2C%2034%20(Sant%20Boi%20de%20Llobregat)%2C%20al%20fons%20el%20Casal%20Parroquial.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/017%20Carrer%20de%20l'Alou%2C%2034%20(Sant%20Boi%20de%20Llobregat)%2C%20al%20fons%20el%20Casal%20Parroquial.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A017_Carrer_de_l'Alou%2C_34_(Sant_Boi_de_Llobregat)%2C_al_fons_el_Casal_Parroquial.jpg",
+      "distancia": 58
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/003%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A003_Ajuntament_de_Sant_Boi_de_Llobregat.jpg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0432584,
+       41.3478081
+      ],
+      [
+       2.043231,
+       41.3477744
+      ],
+      [
+       2.0431783,
+       41.3477094
+      ],
+      [
+       2.0431722,
+       41.3477018
+      ],
+      [
+       2.0431535,
+       41.3476789
+      ],
+      [
+       2.0431297,
+       41.3476493
+      ],
+      [
+       2.0431054,
+       41.3476194
+      ],
+      [
+       2.0430913,
+       41.3476022
+      ],
+      [
+       2.043054,
+       41.3475561
+      ],
+      [
+       2.0431127,
+       41.3475289
+      ],
+      [
+       2.0431244,
+       41.3475235
+      ],
+      [
+       2.0431411,
+       41.3475157
+      ],
+      [
+       2.0432004,
+       41.3474882
+      ],
+      [
+       2.0434079,
+       41.3477389
+      ],
+      [
+       2.0432584,
+       41.3478081
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "ajuntament",
+    "nombre": "Ajuntament de Sant Boi de Llobregat",
+    "tipo": "Ayuntamiento",
+    "descripcion": "Casa consistorial, en la plaza del Ajuntament, en el centro histórico.",
+    "laser": true,
+    "osm": "way/463986553",
+    "osmNombre": "Ajuntament de Sant Boi de Llobregat",
+    "wikidata": null,
+    "web": "https://www.santboi.cat/",
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "003 Ajuntament de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/003%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/003%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A003_Ajuntament_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 1
+     },
+     {
+      "titulo": "002 Ajuntament de Sant Boi de Llobregat, pl. de la Vila - av. Maria Girona",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/002%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat%2C%20pl.%20de%20la%20Vila%20-%20av.%20Maria%20Girona.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/002%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat%2C%20pl.%20de%20la%20Vila%20-%20av.%20Maria%20Girona.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A002_Ajuntament_de_Sant_Boi_de_Llobregat%2C_pl._de_la_Vila_-_av._Maria_Girona.jpg",
+      "distancia": 1
+     },
+     {
+      "titulo": "001 Ajuntament de Sant Boi de Llobregat, façana av. Maria Girona",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/001%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat%2C%20fa%C3%A7ana%20av.%20Maria%20Girona.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/001%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat%2C%20fa%C3%A7ana%20av.%20Maria%20Girona.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A001_Ajuntament_de_Sant_Boi_de_Llobregat%2C_fa%C3%A7ana_av._Maria_Girona.jpg",
+      "distancia": 1
+     },
+     {
+      "titulo": "005 Ajuntament de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/005%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/005%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A005_Ajuntament_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 1
+     },
+     {
+      "titulo": "Tibidabo desde Hospital San Joan de Deu de Sant Boi - panoramio",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Tibidabo%20desde%20Hospital%20San%20Joan%20de%20Deu%20de%20Sant%20Boi%20-%20panoramio.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Tibidabo%20desde%20Hospital%20San%20Joan%20de%20Deu%20de%20Sant%20Boi%20-%20panoramio.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATibidabo_desde_Hospital_San_Joan_de_Deu_de_Sant_Boi_-_panoramio.jpg",
+      "distancia": 31
+     },
+     {
+      "titulo": "Ermita de San Ramón (Sant Boi de Llobregat) - panoramio",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20San%20Ram%C3%B3n%20(Sant%20Boi%20de%20Llobregat)%20-%20panoramio.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20San%20Ram%C3%B3n%20(Sant%20Boi%20de%20Llobregat)%20-%20panoramio.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AErmita_de_San_Ram%C3%B3n_(Sant_Boi_de_Llobregat)_-_panoramio.jpg",
+      "distancia": 31
+     },
+     {
+      "titulo": "01 Plaça de l'Ajuntament i Casa de la Vila (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/01%20Pla%C3%A7a%20de%20l'Ajuntament%20i%20Casa%20de%20la%20Vila%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/01%20Pla%C3%A7a%20de%20l'Ajuntament%20i%20Casa%20de%20la%20Vila%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A01_Pla%C3%A7a_de_l'Ajuntament_i_Casa_de_la_Vila_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 33
+     },
+     {
+      "titulo": "017 Carrer de l'Alou, 34 (Sant Boi de Llobregat), al fons el Casal Parroquial",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/017%20Carrer%20de%20l'Alou%2C%2034%20(Sant%20Boi%20de%20Llobregat)%2C%20al%20fons%20el%20Casal%20Parroquial.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/017%20Carrer%20de%20l'Alou%2C%2034%20(Sant%20Boi%20de%20Llobregat)%2C%20al%20fons%20el%20Casal%20Parroquial.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A017_Carrer_de_l'Alou%2C_34_(Sant_Boi_de_Llobregat)%2C_al_fons_el_Casal_Parroquial.jpg",
+      "distancia": 58
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/003%20Ajuntament%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A003_Ajuntament_de_Sant_Boi_de_Llobregat.jpg",
+    "huella": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.044933,
+     41.346433
+    ]
+   },
+   "properties": {
+    "id": "sant-baldiri",
+    "nombre": "Església de Sant Baldiri",
+    "tipo": "Iglesia",
+    "descripcion": "Iglesia parroquial del siglo XVIII. Conserva la tabla central del retablo gótico de Sant Baldiri, de Lluís Dalmau (1448).",
+    "laser": false,
+    "osm": "way/457412476",
+    "osmNombre": "Parròquia de Sant Baldiri",
+    "wikidata": null,
+    "web": "http://www.parroquiadesantbaldiri.org/",
+    "altura": 3,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "068 Església de Sant Baldiri (Sant Boi de Llobregat), nau central i presbiteri",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/068%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20presbiteri.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/068%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20presbiteri.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A068_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_nau_central_i_presbiteri.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "097 Església de Sant Baldiri (Sant Boi de Llobregat), campanar",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/097%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20campanar.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/097%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20campanar.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A097_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_campanar.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "076 Església de Sant Baldiri (Sant Boi de Llobregat), nau esquerra, reixa",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/076%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20esquerra%2C%20reixa.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/076%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20esquerra%2C%20reixa.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A076_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_nau_esquerra%2C_reixa.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "072 Església de Sant Baldiri (Sant Boi de Llobregat), capelles de la nau esquerra",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/072%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20capelles%20de%20la%20nau%20esquerra.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/072%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20capelles%20de%20la%20nau%20esquerra.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A072_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_capelles_de_la_nau_esquerra.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "071 Església de Sant Baldiri (Sant Boi de Llobregat), estàtua del sant titular",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/071%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20est%C3%A0tua%20del%20sant%20titular.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/071%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20est%C3%A0tua%20del%20sant%20titular.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A071_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_est%C3%A0tua_del_sant_titular.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "100 Església de Sant Baldiri (Sant Boi de Llobregat), façana pl. Mossèn Jaume Oliveras",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/100%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20fa%C3%A7ana%20pl.%20Moss%C3%A8n%20Jaume%20Oliveras.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/100%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20fa%C3%A7ana%20pl.%20Moss%C3%A8n%20Jaume%20Oliveras.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A100_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_fa%C3%A7ana_pl._Moss%C3%A8n_Jaume_Oliveras.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "078 Església de Sant Baldiri (Sant Boi de Llobregat), capçalera",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/078%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20cap%C3%A7alera.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/078%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20cap%C3%A7alera.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A078_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_cap%C3%A7alera.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "069 Església de Sant Baldiri (Sant Boi de Llobregat), nau central i portal d'entrada",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/069%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20portal%20d'entrada.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/069%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20portal%20d'entrada.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A069_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_nau_central_i_portal_d'entrada.jpg",
+      "distancia": 17
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/068%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20presbiteri.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A068_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_nau_central_i_presbiteri.jpg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0445645,
+       41.3463957
+      ],
+      [
+       2.0446697,
+       41.3462161
+      ],
+      [
+       2.0450054,
+       41.3463183
+      ],
+      [
+       2.0453022,
+       41.3464087
+      ],
+      [
+       2.0452637,
+       41.3464805
+      ],
+      [
+       2.0452331,
+       41.3465376
+      ],
+      [
+       2.0452123,
+       41.3465763
+      ],
+      [
+       2.0451729,
+       41.3466498
+      ],
+      [
+       2.0451567,
+       41.3466447
+      ],
+      [
+       2.0446222,
+       41.3464775
+      ],
+      [
+       2.0446502,
+       41.3464243
+      ],
+      [
+       2.0445645,
+       41.3463957
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "sant-baldiri",
+    "nombre": "Església de Sant Baldiri",
+    "tipo": "Iglesia",
+    "descripcion": "Iglesia parroquial del siglo XVIII. Conserva la tabla central del retablo gótico de Sant Baldiri, de Lluís Dalmau (1448).",
+    "laser": false,
+    "osm": "way/457412476",
+    "osmNombre": "Parròquia de Sant Baldiri",
+    "wikidata": null,
+    "web": "http://www.parroquiadesantbaldiri.org/",
+    "altura": 3,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "068 Església de Sant Baldiri (Sant Boi de Llobregat), nau central i presbiteri",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/068%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20presbiteri.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/068%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20presbiteri.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A068_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_nau_central_i_presbiteri.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "097 Església de Sant Baldiri (Sant Boi de Llobregat), campanar",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/097%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20campanar.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/097%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20campanar.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A097_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_campanar.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "076 Església de Sant Baldiri (Sant Boi de Llobregat), nau esquerra, reixa",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/076%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20esquerra%2C%20reixa.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/076%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20esquerra%2C%20reixa.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A076_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_nau_esquerra%2C_reixa.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "072 Església de Sant Baldiri (Sant Boi de Llobregat), capelles de la nau esquerra",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/072%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20capelles%20de%20la%20nau%20esquerra.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/072%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20capelles%20de%20la%20nau%20esquerra.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A072_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_capelles_de_la_nau_esquerra.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "071 Església de Sant Baldiri (Sant Boi de Llobregat), estàtua del sant titular",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/071%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20est%C3%A0tua%20del%20sant%20titular.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/071%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20est%C3%A0tua%20del%20sant%20titular.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A071_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_est%C3%A0tua_del_sant_titular.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "100 Església de Sant Baldiri (Sant Boi de Llobregat), façana pl. Mossèn Jaume Oliveras",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/100%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20fa%C3%A7ana%20pl.%20Moss%C3%A8n%20Jaume%20Oliveras.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/100%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20fa%C3%A7ana%20pl.%20Moss%C3%A8n%20Jaume%20Oliveras.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A100_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_fa%C3%A7ana_pl._Moss%C3%A8n_Jaume_Oliveras.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "078 Església de Sant Baldiri (Sant Boi de Llobregat), capçalera",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/078%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20cap%C3%A7alera.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/078%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20cap%C3%A7alera.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A078_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_cap%C3%A7alera.jpg",
+      "distancia": 17
+     },
+     {
+      "titulo": "069 Església de Sant Baldiri (Sant Boi de Llobregat), nau central i portal d'entrada",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/069%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20portal%20d'entrada.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/069%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20portal%20d'entrada.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A069_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_nau_central_i_portal_d'entrada.jpg",
+      "distancia": 17
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/068%20Esgl%C3%A9sia%20de%20Sant%20Baldiri%20(Sant%20Boi%20de%20Llobregat)%2C%20nau%20central%20i%20presbiteri.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A068_Esgl%C3%A9sia_de_Sant_Baldiri_(Sant_Boi_de_Llobregat)%2C_nau_central_i_presbiteri.jpg",
+    "huella": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.046343,
+     41.34736
+    ]
+   },
+   "properties": {
+    "id": "termes-romanes",
+    "nombre": "Termes Romanes",
+    "tipo": "Museo · yacimiento romano",
+    "descripcion": "Baños romanos de los siglos II-III, uno de los conjuntos termales mejor conservados de Catalunya. Sede del Museu de Sant Boi.",
+    "laser": false,
+    "osm": "way/1303633790",
+    "osmNombre": "Termes romanes",
+    "wikidata": null,
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (2)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(2).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(2).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(2).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (27)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(27).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(27).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(27).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (17)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(17).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(17).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(17).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termas Romanas II",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termas%20Romanas%20II.JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termas%20Romanas%20II.JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermas_Romanas_II.JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (16)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(16).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(16).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(16).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (4)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(4).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(4).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(4).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (9)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(9).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(9).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(9).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (10)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(10).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(10).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(10).JPG",
+      "distancia": 15
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(2).JPG?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(2).JPG"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0461651,
+       41.3474011
+      ],
+      [
+       2.0461415,
+       41.3473948
+      ],
+      [
+       2.0461633,
+       41.3473212
+      ],
+      [
+       2.046186,
+       41.3472563
+      ],
+      [
+       2.0462333,
+       41.3472637
+      ],
+      [
+       2.0462347,
+       41.347261
+      ],
+      [
+       2.0462402,
+       41.3472623
+      ],
+      [
+       2.0463051,
+       41.3472771
+      ],
+      [
+       2.0463465,
+       41.3472865
+      ],
+      [
+       2.046379,
+       41.3472939
+      ],
+      [
+       2.0464121,
+       41.3473015
+      ],
+      [
+       2.0464115,
+       41.3473051
+      ],
+      [
+       2.0464357,
+       41.3473079
+      ],
+      [
+       2.0464354,
+       41.3473131
+      ],
+      [
+       2.046456,
+       41.3473136
+      ],
+      [
+       2.046456,
+       41.3473189
+      ],
+      [
+       2.0464712,
+       41.3473184
+      ],
+      [
+       2.0464734,
+       41.3473262
+      ],
+      [
+       2.0464891,
+       41.3473236
+      ],
+      [
+       2.0464921,
+       41.3473291
+      ],
+      [
+       2.0465031,
+       41.3473235
+      ],
+      [
+       2.0465343,
+       41.3473556
+      ],
+      [
+       2.0465308,
+       41.3473579
+      ],
+      [
+       2.0465353,
+       41.3473627
+      ],
+      [
+       2.0465449,
+       41.347373
+      ],
+      [
+       2.0465135,
+       41.347389
+      ],
+      [
+       2.0464841,
+       41.347404
+      ],
+      [
+       2.0464526,
+       41.3474049
+      ],
+      [
+       2.0464509,
+       41.3474176
+      ],
+      [
+       2.0464195,
+       41.3474159
+      ],
+      [
+       2.0464168,
+       41.3474369
+      ],
+      [
+       2.0463848,
+       41.347435
+      ],
+      [
+       2.0463813,
+       41.3474536
+      ],
+      [
+       2.0463722,
+       41.3474579
+      ],
+      [
+       2.0463464,
+       41.3474537
+      ],
+      [
+       2.046344,
+       41.3474637
+      ],
+      [
+       2.046295,
+       41.347457
+      ],
+      [
+       2.0462931,
+       41.3474639
+      ],
+      [
+       2.0461834,
+       41.3474428
+      ],
+      [
+       2.0461546,
+       41.347437
+      ],
+      [
+       2.0461651,
+       41.3474011
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "termes-romanes",
+    "nombre": "Termes Romanes",
+    "tipo": "Museo · yacimiento romano",
+    "descripcion": "Baños romanos de los siglos II-III, uno de los conjuntos termales mejor conservados de Catalunya. Sede del Museu de Sant Boi.",
+    "laser": false,
+    "osm": "way/1303633790",
+    "osmNombre": "Termes romanes",
+    "wikidata": null,
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (2)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(2).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(2).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(2).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (27)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(27).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(27).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(27).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (17)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(17).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(17).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(17).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termas Romanas II",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termas%20Romanas%20II.JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termas%20Romanas%20II.JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermas_Romanas_II.JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (16)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(16).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(16).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(16).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (4)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(4).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(4).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(4).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (9)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(9).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(9).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(9).JPG",
+      "distancia": 15
+     },
+     {
+      "titulo": "Termes Romanes de Sant Boi de Llobregat (10)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(10).JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(10).JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(10).JPG",
+      "distancia": 15
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Termes%20Romanes%20de%20Sant%20Boi%20de%20Llobregat%20(2).JPG?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3ATermes_Romanes_de_Sant_Boi_de_Llobregat_(2).JPG",
+    "huella": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.045478,
+     41.347036
+    ]
+   },
+   "properties": {
+    "id": "can-barraquer",
+    "nombre": "Can Barraquer",
+    "tipo": "Museo · casa señorial",
+    "descripcion": "Casa señorial del siglo XVI, sede de exposiciones del Museu de Sant Boi.",
+    "laser": false,
+    "osm": "way/465976610",
+    "osmNombre": "Museu de Sant Boi",
+    "wikidata": null,
+    "web": null,
+    "altura": 10.5,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "037 Can Barraquer, c. Pont 5-7, Museu de Sant Boi de Llobregat, des del c. Hospital",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/037%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20des%20del%20c.%20Hospital.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/037%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20des%20del%20c.%20Hospital.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A037_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat%2C_des_del_c._Hospital.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "055 Can Barraquer, c. Pont 5-7, Museu de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/055%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/055%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A055_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "059 Museu de Sant Boi de Llobregat, c. Pont 3, relleu de Sant Miquel",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/059%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20c.%20Pont%203%2C%20relleu%20de%20Sant%20Miquel.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/059%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20c.%20Pont%203%2C%20relleu%20de%20Sant%20Miquel.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A059_Museu_de_Sant_Boi_de_Llobregat%2C_c._Pont_3%2C_relleu_de_Sant_Miquel.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "056 Ca la Teresa de l'Oli i Can Barraquer, c. Pont 3-7, Museu de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/056%20Ca%20la%20Teresa%20de%20l'Oli%20i%20Can%20Barraquer%2C%20c.%20Pont%203-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/056%20Ca%20la%20Teresa%20de%20l'Oli%20i%20Can%20Barraquer%2C%20c.%20Pont%203-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A056_Ca_la_Teresa_de_l'Oli_i_Can_Barraquer%2C_c._Pont_3-7%2C_Museu_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "061 Ca la Teresa de l'Oli i Can Barraquer, c. Pont 3-7, Museu de Sant Boi de Llobregat, finestres",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/061%20Ca%20la%20Teresa%20de%20l'Oli%20i%20Can%20Barraquer%2C%20c.%20Pont%203-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20finestres.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/061%20Ca%20la%20Teresa%20de%20l'Oli%20i%20Can%20Barraquer%2C%20c.%20Pont%203-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20finestres.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A061_Ca_la_Teresa_de_l'Oli_i_Can_Barraquer%2C_c._Pont_3-7%2C_Museu_de_Sant_Boi_de_Llobregat%2C_finestres.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "020 Ca la Teresa de l'Oli, c. Pont 1-3 (Sant Boi de Llobregat), façana de la pl. Constitució",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/020%20Ca%20la%20Teresa%20de%20l'Oli%2C%20c.%20Pont%201-3%20(Sant%20Boi%20de%20Llobregat)%2C%20fa%C3%A7ana%20de%20la%20pl.%20Constituci%C3%B3.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/020%20Ca%20la%20Teresa%20de%20l'Oli%2C%20c.%20Pont%201-3%20(Sant%20Boi%20de%20Llobregat)%2C%20fa%C3%A7ana%20de%20la%20pl.%20Constituci%C3%B3.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A020_Ca_la_Teresa_de_l'Oli%2C_c._Pont_1-3_(Sant_Boi_de_Llobregat)%2C_fa%C3%A7ana_de_la_pl._Constituci%C3%B3.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "054 Can Barraquer, c. Pont 5-7, Museu de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/054%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/054%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A054_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "057 Can Barraquer, c. Pont 5-7, Museu de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/057%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/057%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A057_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 3
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/037%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20des%20del%20c.%20Hospital.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A037_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat%2C_des_del_c._Hospital.jpg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0456019,
+       41.3469583
+      ],
+      [
+       2.0456632,
+       41.3470761
+      ],
+      [
+       2.0456509,
+       41.347085
+      ],
+      [
+       2.0456139,
+       41.3471115
+      ],
+      [
+       2.045597,
+       41.3471237
+      ],
+      [
+       2.0455347,
+       41.3470876
+      ],
+      [
+       2.0455026,
+       41.3471241
+      ],
+      [
+       2.0454501,
+       41.3470955
+      ],
+      [
+       2.0454037,
+       41.3470637
+      ],
+      [
+       2.0453836,
+       41.3470493
+      ],
+      [
+       2.0452938,
+       41.347011
+      ],
+      [
+       2.0453261,
+       41.3469479
+      ],
+      [
+       2.0454022,
+       41.3469654
+      ],
+      [
+       2.0454484,
+       41.3470043
+      ],
+      [
+       2.0455191,
+       41.3469791
+      ],
+      [
+       2.0456019,
+       41.3469583
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "can-barraquer",
+    "nombre": "Can Barraquer",
+    "tipo": "Museo · casa señorial",
+    "descripcion": "Casa señorial del siglo XVI, sede de exposiciones del Museu de Sant Boi.",
+    "laser": false,
+    "osm": "way/465976610",
+    "osmNombre": "Museu de Sant Boi",
+    "wikidata": null,
+    "web": null,
+    "altura": 10.5,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "037 Can Barraquer, c. Pont 5-7, Museu de Sant Boi de Llobregat, des del c. Hospital",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/037%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20des%20del%20c.%20Hospital.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/037%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20des%20del%20c.%20Hospital.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A037_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat%2C_des_del_c._Hospital.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "055 Can Barraquer, c. Pont 5-7, Museu de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/055%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/055%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A055_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "059 Museu de Sant Boi de Llobregat, c. Pont 3, relleu de Sant Miquel",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/059%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20c.%20Pont%203%2C%20relleu%20de%20Sant%20Miquel.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/059%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20c.%20Pont%203%2C%20relleu%20de%20Sant%20Miquel.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A059_Museu_de_Sant_Boi_de_Llobregat%2C_c._Pont_3%2C_relleu_de_Sant_Miquel.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "056 Ca la Teresa de l'Oli i Can Barraquer, c. Pont 3-7, Museu de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/056%20Ca%20la%20Teresa%20de%20l'Oli%20i%20Can%20Barraquer%2C%20c.%20Pont%203-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/056%20Ca%20la%20Teresa%20de%20l'Oli%20i%20Can%20Barraquer%2C%20c.%20Pont%203-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A056_Ca_la_Teresa_de_l'Oli_i_Can_Barraquer%2C_c._Pont_3-7%2C_Museu_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "061 Ca la Teresa de l'Oli i Can Barraquer, c. Pont 3-7, Museu de Sant Boi de Llobregat, finestres",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/061%20Ca%20la%20Teresa%20de%20l'Oli%20i%20Can%20Barraquer%2C%20c.%20Pont%203-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20finestres.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/061%20Ca%20la%20Teresa%20de%20l'Oli%20i%20Can%20Barraquer%2C%20c.%20Pont%203-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20finestres.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A061_Ca_la_Teresa_de_l'Oli_i_Can_Barraquer%2C_c._Pont_3-7%2C_Museu_de_Sant_Boi_de_Llobregat%2C_finestres.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "020 Ca la Teresa de l'Oli, c. Pont 1-3 (Sant Boi de Llobregat), façana de la pl. Constitució",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/020%20Ca%20la%20Teresa%20de%20l'Oli%2C%20c.%20Pont%201-3%20(Sant%20Boi%20de%20Llobregat)%2C%20fa%C3%A7ana%20de%20la%20pl.%20Constituci%C3%B3.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/020%20Ca%20la%20Teresa%20de%20l'Oli%2C%20c.%20Pont%201-3%20(Sant%20Boi%20de%20Llobregat)%2C%20fa%C3%A7ana%20de%20la%20pl.%20Constituci%C3%B3.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A020_Ca_la_Teresa_de_l'Oli%2C_c._Pont_1-3_(Sant_Boi_de_Llobregat)%2C_fa%C3%A7ana_de_la_pl._Constituci%C3%B3.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "054 Can Barraquer, c. Pont 5-7, Museu de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/054%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/054%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A054_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 3
+     },
+     {
+      "titulo": "057 Can Barraquer, c. Pont 5-7, Museu de Sant Boi de Llobregat",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/057%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/057%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A057_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat.jpg",
+      "distancia": 3
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/037%20Can%20Barraquer%2C%20c.%20Pont%205-7%2C%20Museu%20de%20Sant%20Boi%20de%20Llobregat%2C%20des%20del%20c.%20Hospital.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A037_Can_Barraquer%2C_c._Pont_5-7%2C_Museu_de_Sant_Boi_de_Llobregat%2C_des_del_c._Hospital.jpg",
+    "huella": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.017077,
+     41.343531
+    ]
+   },
+   "properties": {
+    "id": "torre-benviure",
+    "nombre": "Torre de Benviure",
+    "tipo": "Monumento",
+    "descripcion": "Torre de defensa medieval junto a la masía de Benviure, cerca del Llobregat.",
+    "laser": false,
+    "osm": "way/887931631",
+    "osmNombre": "Torre de Benviure",
+    "wikidata": "Q22893602",
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20de%20Benviure.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File:Torre_de_Benviure.jpg",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Torre_de_Benviure",
+    "wikipedia": "https://ca.wikipedia.org/wiki/Torre_de_Benviure",
+    "galeria": [
+     {
+      "titulo": "Torre Benviure",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20Benviure.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20Benviure.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATorre_Benviure.jpg",
+      "distancia": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0170482,
+       41.3435642
+      ],
+      [
+       2.0170351,
+       41.3435548
+      ],
+      [
+       2.017027,
+       41.3435427
+      ],
+      [
+       2.0170248,
+       41.3435293
+      ],
+      [
+       2.0170287,
+       41.3435161
+      ],
+      [
+       2.0170383,
+       41.3435046
+      ],
+      [
+       2.0170513,
+       41.3434968
+      ],
+      [
+       2.0170669,
+       41.3434923
+      ],
+      [
+       2.0170835,
+       41.3434918
+      ],
+      [
+       2.0170996,
+       41.3434951
+      ],
+      [
+       2.0171135,
+       41.3435021
+      ],
+      [
+       2.0171238,
+       41.3435119
+      ],
+      [
+       2.0171294,
+       41.3435237
+      ],
+      [
+       2.01713,
+       41.3435362
+      ],
+      [
+       2.0171253,
+       41.3435482
+      ],
+      [
+       2.0171148,
+       41.3435593
+      ],
+      [
+       2.0171001,
+       41.3435671
+      ],
+      [
+       2.0170827,
+       41.3435707
+      ],
+      [
+       2.0170647,
+       41.3435697
+      ],
+      [
+       2.0170482,
+       41.3435642
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "torre-benviure",
+    "nombre": "Torre de Benviure",
+    "tipo": "Monumento",
+    "descripcion": "Torre de defensa medieval junto a la masía de Benviure, cerca del Llobregat.",
+    "laser": false,
+    "osm": "way/887931631",
+    "osmNombre": "Torre de Benviure",
+    "wikidata": "Q22893602",
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20de%20Benviure.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File:Torre_de_Benviure.jpg",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Torre_de_Benviure",
+    "wikipedia": "https://ca.wikipedia.org/wiki/Torre_de_Benviure",
+    "galeria": [
+     {
+      "titulo": "Torre Benviure",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20Benviure.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20Benviure.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ATorre_Benviure.jpg",
+      "distancia": 1
+     }
+    ],
+    "huella": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.042724,
+     41.342042
+    ]
+   },
+   "properties": {
+    "id": "can-massallera",
+    "nombre": "Can Massallera",
+    "tipo": "Equipamiento cultural",
+    "descripcion": "Antigua fábrica textil convertida en centro de entidades y espacio de actos.",
+    "laser": false,
+    "osm": "way/1230559650",
+    "osmNombre": "Can Massallera",
+    "wikidata": null,
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "133 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/133%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/133%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A133_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "147 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), vestíbul",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/147%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20vest%C3%ADbul.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/147%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20vest%C3%ADbul.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A147_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_vest%C3%ADbul.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "149 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), logotip",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/149%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20logotip.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/149%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20logotip.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A149_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_logotip.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "137 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), la geganta Ramona",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/137%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20la%20geganta%20Ramona.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/137%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20la%20geganta%20Ramona.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A137_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_la_geganta_Ramona.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "134 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), el gegantó Santbo",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/134%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20el%20gegant%C3%B3%20Santbo.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/134%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20el%20gegant%C3%B3%20Santbo.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A134_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_el_gegant%C3%B3_Santbo.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "151 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), plafó informatiu",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/151%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20plaf%C3%B3%20informatiu.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/151%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20plaf%C3%B3%20informatiu.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A151_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_plaf%C3%B3_informatiu.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "141 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), vestíbul de la colla castellera",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/141%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20vest%C3%ADbul%20de%20la%20colla%20castellera.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/141%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20vest%C3%ADbul%20de%20la%20colla%20castellera.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A141_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_vest%C3%ADbul_de_la_colla_castellera.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "143 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), pati",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/143%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20pati.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/143%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20pati.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A143_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_pati.jpg",
+      "distancia": 35
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/133%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat).jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A133_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat).jpg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0425814,
+       41.3425033
+      ],
+      [
+       2.0428379,
+       41.3422698
+      ],
+      [
+       2.0428938,
+       41.342219
+      ],
+      [
+       2.0429703,
+       41.3421489
+      ],
+      [
+       2.0421793,
+       41.3416495
+      ],
+      [
+       2.0421063,
+       41.3416034
+      ],
+      [
+       2.042112,
+       41.3415977
+      ],
+      [
+       2.0421517,
+       41.3415615
+      ],
+      [
+       2.0421928,
+       41.341524
+      ],
+      [
+       2.0422483,
+       41.3414718
+      ],
+      [
+       2.0422692,
+       41.3414524
+      ],
+      [
+       2.042284,
+       41.3414616
+      ],
+      [
+       2.0423445,
+       41.3414994
+      ],
+      [
+       2.0427066,
+       41.3417256
+      ],
+      [
+       2.0432035,
+       41.3420359
+      ],
+      [
+       2.0432764,
+       41.3420815
+      ],
+      [
+       2.0433416,
+       41.3421222
+      ],
+      [
+       2.0430966,
+       41.3423472
+      ],
+      [
+       2.0430691,
+       41.3423725
+      ],
+      [
+       2.043041,
+       41.3423982
+      ],
+      [
+       2.042787,
+       41.3426316
+      ],
+      [
+       2.0425814,
+       41.3425033
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "can-massallera",
+    "nombre": "Can Massallera",
+    "tipo": "Equipamiento cultural",
+    "descripcion": "Antigua fábrica textil convertida en centro de entidades y espacio de actos.",
+    "laser": false,
+    "osm": "way/1230559650",
+    "osmNombre": "Can Massallera",
+    "wikidata": null,
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "133 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/133%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/133%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A133_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "147 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), vestíbul",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/147%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20vest%C3%ADbul.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/147%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20vest%C3%ADbul.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A147_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_vest%C3%ADbul.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "149 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), logotip",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/149%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20logotip.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/149%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20logotip.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A149_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_logotip.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "137 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), la geganta Ramona",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/137%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20la%20geganta%20Ramona.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/137%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20la%20geganta%20Ramona.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A137_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_la_geganta_Ramona.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "134 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), el gegantó Santbo",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/134%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20el%20gegant%C3%B3%20Santbo.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/134%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20el%20gegant%C3%B3%20Santbo.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A134_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_el_gegant%C3%B3_Santbo.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "151 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), plafó informatiu",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/151%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20plaf%C3%B3%20informatiu.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/151%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20plaf%C3%B3%20informatiu.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A151_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_plaf%C3%B3_informatiu.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "141 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), vestíbul de la colla castellera",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/141%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20vest%C3%ADbul%20de%20la%20colla%20castellera.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/141%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20vest%C3%ADbul%20de%20la%20colla%20castellera.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A141_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_vest%C3%ADbul_de_la_colla_castellera.jpg",
+      "distancia": 35
+     },
+     {
+      "titulo": "143 Can Massallera, c. Mallorca 30-34 (Sant Boi de Llobregat), pati",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/143%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20pati.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/143%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat)%2C%20pati.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A143_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat)%2C_pati.jpg",
+      "distancia": 35
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/133%20Can%20Massallera%2C%20c.%20Mallorca%2030-34%20(Sant%20Boi%20de%20Llobregat).jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A133_Can_Massallera%2C_c._Mallorca_30-34_(Sant_Boi_de_Llobregat).jpg",
+    "huella": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.041717,
+     41.346512
+    ]
+   },
+   "properties": {
+    "id": "cal-ninyo",
+    "nombre": "Cal Ninyo",
+    "tipo": "Centro cultural",
+    "descripcion": "Antiguo restaurante y sala de baile, hoy centro cultural.",
+    "laser": false,
+    "osm": "way/464147498",
+    "osmNombre": "Cal Ninyo",
+    "wikidata": null,
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "109 Cal Ninyo, c. Major 43 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/109%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/109%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A109_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "111 Cal Ninyo, c. Major 43 (Sant Boi de Llobregat), plafó informatiu",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/111%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat)%2C%20plaf%C3%B3%20informatiu.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/111%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat)%2C%20plaf%C3%B3%20informatiu.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A111_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat)%2C_plaf%C3%B3_informatiu.jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "112 Cal Ninyo, c. Major 43 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/112%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/112%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A112_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "062 Teatre de Cal Ninyo, c. Joan Bardina 44-46 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/062%20Teatre%20de%20Cal%20Ninyo%2C%20c.%20Joan%20Bardina%2044-46%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/062%20Teatre%20de%20Cal%20Ninyo%2C%20c.%20Joan%20Bardina%2044-46%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A062_Teatre_de_Cal_Ninyo%2C_c._Joan_Bardina_44-46_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "110 Cal Ninyo, c. Major 43 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/110%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/110%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A110_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "113 Carrer Major (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/113%20Carrer%20Major%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/113%20Carrer%20Major%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A113_Carrer_Major_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 15
+     },
+     {
+      "titulo": "102 Carrer Major (Sant Boi de Llobregat), amb Can Mateu en primer terme",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/102%20Carrer%20Major%20(Sant%20Boi%20de%20Llobregat)%2C%20amb%20Can%20Mateu%20en%20primer%20terme.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/102%20Carrer%20Major%20(Sant%20Boi%20de%20Llobregat)%2C%20amb%20Can%20Mateu%20en%20primer%20terme.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A102_Carrer_Major_(Sant_Boi_de_Llobregat)%2C_amb_Can_Mateu_en_primer_terme.jpg",
+      "distancia": 15
+     },
+     {
+      "titulo": "156 Casa al c. Major, 49 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/156%20Casa%20al%20c.%20Major%2C%2049%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/156%20Casa%20al%20c.%20Major%2C%2049%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A156_Casa_al_c._Major%2C_49_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 22
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/109%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A109_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat).jpg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0416127,
+       41.3466091
+      ],
+      [
+       2.0416239,
+       41.3465776
+      ],
+      [
+       2.0416361,
+       41.3465435
+      ],
+      [
+       2.0416441,
+       41.3465212
+      ],
+      [
+       2.0416482,
+       41.3465094
+      ],
+      [
+       2.04168,
+       41.3464125
+      ],
+      [
+       2.0416937,
+       41.3464222
+      ],
+      [
+       2.0417398,
+       41.3463857
+      ],
+      [
+       2.0418207,
+       41.3464009
+      ],
+      [
+       2.0418201,
+       41.3464028
+      ],
+      [
+       2.0418152,
+       41.3464018
+      ],
+      [
+       2.0417795,
+       41.3464989
+      ],
+      [
+       2.0417991,
+       41.3465029
+      ],
+      [
+       2.0417816,
+       41.3465505
+      ],
+      [
+       2.041778,
+       41.3465606
+      ],
+      [
+       2.041758,
+       41.3466165
+      ],
+      [
+       2.0417574,
+       41.3466183
+      ],
+      [
+       2.0417506,
+       41.3466375
+      ],
+      [
+       2.0417369,
+       41.3466344
+      ],
+      [
+       2.041677,
+       41.3466222
+      ],
+      [
+       2.0416127,
+       41.3466091
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "cal-ninyo",
+    "nombre": "Cal Ninyo",
+    "tipo": "Centro cultural",
+    "descripcion": "Antiguo restaurante y sala de baile, hoy centro cultural.",
+    "laser": false,
+    "osm": "way/464147498",
+    "osmNombre": "Cal Ninyo",
+    "wikidata": null,
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [
+     {
+      "titulo": "109 Cal Ninyo, c. Major 43 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/109%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/109%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A109_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "111 Cal Ninyo, c. Major 43 (Sant Boi de Llobregat), plafó informatiu",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/111%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat)%2C%20plaf%C3%B3%20informatiu.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/111%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat)%2C%20plaf%C3%B3%20informatiu.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A111_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat)%2C_plaf%C3%B3_informatiu.jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "112 Cal Ninyo, c. Major 43 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/112%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/112%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A112_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "062 Teatre de Cal Ninyo, c. Joan Bardina 44-46 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/062%20Teatre%20de%20Cal%20Ninyo%2C%20c.%20Joan%20Bardina%2044-46%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/062%20Teatre%20de%20Cal%20Ninyo%2C%20c.%20Joan%20Bardina%2044-46%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A062_Teatre_de_Cal_Ninyo%2C_c._Joan_Bardina_44-46_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "110 Cal Ninyo, c. Major 43 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/110%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/110%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A110_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 13
+     },
+     {
+      "titulo": "113 Carrer Major (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/113%20Carrer%20Major%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/113%20Carrer%20Major%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A113_Carrer_Major_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 15
+     },
+     {
+      "titulo": "102 Carrer Major (Sant Boi de Llobregat), amb Can Mateu en primer terme",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/102%20Carrer%20Major%20(Sant%20Boi%20de%20Llobregat)%2C%20amb%20Can%20Mateu%20en%20primer%20terme.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/102%20Carrer%20Major%20(Sant%20Boi%20de%20Llobregat)%2C%20amb%20Can%20Mateu%20en%20primer%20terme.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A102_Carrer_Major_(Sant_Boi_de_Llobregat)%2C_amb_Can_Mateu_en_primer_terme.jpg",
+      "distancia": 15
+     },
+     {
+      "titulo": "156 Casa al c. Major, 49 (Sant Boi de Llobregat)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/156%20Casa%20al%20c.%20Major%2C%2049%20(Sant%20Boi%20de%20Llobregat).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/156%20Casa%20al%20c.%20Major%2C%2049%20(Sant%20Boi%20de%20Llobregat).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3A156_Casa_al_c._Major%2C_49_(Sant_Boi_de_Llobregat).jpg",
+      "distancia": 22
+     }
+    ],
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/109%20Cal%20Ninyo%2C%20c.%20Major%2043%20(Sant%20Boi%20de%20Llobregat).jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File%3A109_Cal_Ninyo%2C_c._Major_43_(Sant_Boi_de_Llobregat).jpg",
+    "huella": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.010888,
+     41.337742
+    ]
+   },
+   "properties": {
+    "id": "sant-ramon",
+    "nombre": "Ermita de Sant Ramon",
+    "tipo": "Ermita · montaña",
+    "descripcion": "Ermita en lo alto de la montaña de Sant Ramon, con vistas sobre el delta del Llobregat.",
+    "laser": false,
+    "osm": "way/439772771",
+    "osmNombre": "Ermita de Sant Ramon",
+    "wikidata": "Q2838190",
+    "web": "https://www.santboi.cat/",
+    "altura": 3,
+    "posicion": "osm",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20Sant%20Ramon.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File:Ermita_de_Sant_Ramon.jpg",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Ermita_de_Sant_Ramon_(Sant_Boi_de_Llobregat)",
+    "wikipedia": "https://ca.wikipedia.org/wiki/Ermita_de_Sant_Ramon",
+    "galeria": [
+     {
+      "titulo": "Ermita de Sant Ramon dalt d'un turó amb arbres al voltant",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20Sant%20Ramon%20dalt%20d'un%20tur%C3%B3%20amb%20arbres%20al%20voltant.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20Sant%20Ramon%20dalt%20d'un%20tur%C3%B3%20amb%20arbres%20al%20voltant.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AErmita_de_Sant_Ramon_dalt_d'un_tur%C3%B3_amb_arbres_al_voltant.jpg",
+      "distancia": 4
+     },
+     {
+      "titulo": "Grup de nens i alguns homes asseguts en una escala davant de l'ermita de Sant Ramon",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Grup%20de%20nens%20i%20alguns%20homes%20asseguts%20en%20una%20escala%20davant%20de%20l'ermita%20de%20Sant%20Ramon.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Grup%20de%20nens%20i%20alguns%20homes%20asseguts%20en%20una%20escala%20davant%20de%20l'ermita%20de%20Sant%20Ramon.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AGrup_de_nens_i_alguns_homes_asseguts_en_una_escala_davant_de_l'ermita_de_Sant_Ramon.jpg",
+      "distancia": 4
+     },
+     {
+      "titulo": "Altar de l'ermita de Sant Ramon, al Montbaig (AFCEC AGUIRRE X 154)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Altar%20de%20l'ermita%20de%20Sant%20Ramon%2C%20al%20Montbaig%20(AFCEC%20AGUIRRE%20X%20154).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Altar%20de%20l'ermita%20de%20Sant%20Ramon%2C%20al%20Montbaig%20(AFCEC%20AGUIRRE%20X%20154).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AAltar_de_l'ermita_de_Sant_Ramon%2C_al_Montbaig_(AFCEC_AGUIRRE_X_154).jpg",
+      "distancia": 8
+     },
+     {
+      "titulo": "Vista de la Ermita de Sant Ramon",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20de%20la%20Ermita%20de%20Sant%20Ramon.JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20de%20la%20Ermita%20de%20Sant%20Ramon.JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AVista_de_la_Ermita_de_Sant_Ramon.JPG",
+      "distancia": 8
+     },
+     {
+      "titulo": "Vista desde Ermita de Sant Ramon",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20desde%20Ermita%20de%20Sant%20Ramon.JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20desde%20Ermita%20de%20Sant%20Ramon.JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AVista_desde_Ermita_de_Sant_Ramon.JPG",
+      "distancia": 8
+     },
+     {
+      "titulo": "Picnic sant ramon - panoramio",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Picnic%20sant%20ramon%20-%20panoramio.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Picnic%20sant%20ramon%20-%20panoramio.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3APicnic_sant_ramon_-_panoramio.jpg",
+      "distancia": 58
+     },
+     {
+      "titulo": "Sant ramon panoramica - panoramio",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sant%20ramon%20panoramica%20-%20panoramio.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Sant%20ramon%20panoramica%20-%20panoramio.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ASant_ramon_panoramica_-_panoramio.jpg",
+      "distancia": 66
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0109865,
+       41.3377511
+      ],
+      [
+       2.0109707,
+       41.3378061
+      ],
+      [
+       2.0109649,
+       41.3378353
+      ],
+      [
+       2.0107654,
+       41.3378026
+      ],
+      [
+       2.010778,
+       41.33776
+      ],
+      [
+       2.010788,
+       41.3377264
+      ],
+      [
+       2.0107999,
+       41.3376914
+      ],
+      [
+       2.0108144,
+       41.337649
+      ],
+      [
+       2.010836,
+       41.3376524
+      ],
+      [
+       2.0109864,
+       41.3376756
+      ],
+      [
+       2.0110099,
+       41.3376793
+      ],
+      [
+       2.0109972,
+       41.3377235
+      ],
+      [
+       2.0109865,
+       41.3377511
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "sant-ramon",
+    "nombre": "Ermita de Sant Ramon",
+    "tipo": "Ermita · montaña",
+    "descripcion": "Ermita en lo alto de la montaña de Sant Ramon, con vistas sobre el delta del Llobregat.",
+    "laser": false,
+    "osm": "way/439772771",
+    "osmNombre": "Ermita de Sant Ramon",
+    "wikidata": "Q2838190",
+    "web": "https://www.santboi.cat/",
+    "altura": 3,
+    "posicion": "osm",
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20Sant%20Ramon.jpg?width=640",
+    "fotoPagina": "https://commons.wikimedia.org/wiki/File:Ermita_de_Sant_Ramon.jpg",
+    "commons": "https://commons.wikimedia.org/wiki/Category:Ermita_de_Sant_Ramon_(Sant_Boi_de_Llobregat)",
+    "wikipedia": "https://ca.wikipedia.org/wiki/Ermita_de_Sant_Ramon",
+    "galeria": [
+     {
+      "titulo": "Ermita de Sant Ramon dalt d'un turó amb arbres al voltant",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20Sant%20Ramon%20dalt%20d'un%20tur%C3%B3%20amb%20arbres%20al%20voltant.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita%20de%20Sant%20Ramon%20dalt%20d'un%20tur%C3%B3%20amb%20arbres%20al%20voltant.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AErmita_de_Sant_Ramon_dalt_d'un_tur%C3%B3_amb_arbres_al_voltant.jpg",
+      "distancia": 4
+     },
+     {
+      "titulo": "Grup de nens i alguns homes asseguts en una escala davant de l'ermita de Sant Ramon",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Grup%20de%20nens%20i%20alguns%20homes%20asseguts%20en%20una%20escala%20davant%20de%20l'ermita%20de%20Sant%20Ramon.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Grup%20de%20nens%20i%20alguns%20homes%20asseguts%20en%20una%20escala%20davant%20de%20l'ermita%20de%20Sant%20Ramon.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AGrup_de_nens_i_alguns_homes_asseguts_en_una_escala_davant_de_l'ermita_de_Sant_Ramon.jpg",
+      "distancia": 4
+     },
+     {
+      "titulo": "Altar de l'ermita de Sant Ramon, al Montbaig (AFCEC AGUIRRE X 154)",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Altar%20de%20l'ermita%20de%20Sant%20Ramon%2C%20al%20Montbaig%20(AFCEC%20AGUIRRE%20X%20154).jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Altar%20de%20l'ermita%20de%20Sant%20Ramon%2C%20al%20Montbaig%20(AFCEC%20AGUIRRE%20X%20154).jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AAltar_de_l'ermita_de_Sant_Ramon%2C_al_Montbaig_(AFCEC_AGUIRRE_X_154).jpg",
+      "distancia": 8
+     },
+     {
+      "titulo": "Vista de la Ermita de Sant Ramon",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20de%20la%20Ermita%20de%20Sant%20Ramon.JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20de%20la%20Ermita%20de%20Sant%20Ramon.JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AVista_de_la_Ermita_de_Sant_Ramon.JPG",
+      "distancia": 8
+     },
+     {
+      "titulo": "Vista desde Ermita de Sant Ramon",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20desde%20Ermita%20de%20Sant%20Ramon.JPG?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20desde%20Ermita%20de%20Sant%20Ramon.JPG?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3AVista_desde_Ermita_de_Sant_Ramon.JPG",
+      "distancia": 8
+     },
+     {
+      "titulo": "Picnic sant ramon - panoramio",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Picnic%20sant%20ramon%20-%20panoramio.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Picnic%20sant%20ramon%20-%20panoramio.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3APicnic_sant_ramon_-_panoramio.jpg",
+      "distancia": 58
+     },
+     {
+      "titulo": "Sant ramon panoramica - panoramio",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sant%20ramon%20panoramica%20-%20panoramio.jpg?width=1600",
+      "miniatura": "https://commons.wikimedia.org/wiki/Special:FilePath/Sant%20ramon%20panoramica%20-%20panoramio.jpg?width=320",
+      "pagina": "https://commons.wikimedia.org/wiki/File%3ASant_ramon_panoramica_-_panoramio.jpg",
+      "distancia": 66
+     }
+    ],
+    "huella": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.004849,
+     41.354545
+    ]
+   },
+   "properties": {
+    "id": "can-palos",
+    "nombre": "Can Palós",
+    "tipo": "Educación ambiental",
+    "descripcion": "Masía que acoge el centro de educación ambiental, en la falda de la montaña.",
+    "laser": false,
+    "osm": "way/439909650",
+    "osmNombre": "Can Palos",
+    "wikidata": null,
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "galeria": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.0047383,
+       41.3545999
+      ],
+      [
+       2.004803,
+       41.3544565
+      ],
+      [
+       2.0049601,
+       41.3544946
+      ],
+      [
+       2.0049355,
+       41.3545501
+      ],
+      [
+       2.0049154,
+       41.3545467
+      ],
+      [
+       2.0048739,
+       41.3546334
+      ],
+      [
+       2.0047383,
+       41.3545999
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "can-palos",
+    "nombre": "Can Palós",
+    "tipo": "Educación ambiental",
+    "descripcion": "Masía que acoge el centro de educación ambiental, en la falda de la montaña.",
+    "laser": false,
+    "osm": "way/439909650",
+    "osmNombre": "Can Palos",
+    "wikidata": null,
+    "web": null,
+    "altura": null,
+    "posicion": "osm",
+    "galeria": [],
+    "huella": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "municipio": "Sant Boi de Llobregat",
+ "superficie_ha": 2151.6,
+ "resolucion_m": 5,
+ "generado": "2026-12-13",
+ "metodo": "Clasificación en rejilla de 5 m dentro del término municipal. Prioridad: edificios emblemáticos > río y agua > zona empresarial > parques > otros usos urbanos > ciudad > agrícola > cobertura por satélite (bosque, cultivos, construido, agua).",
+ "fuentes": [
+  "OpenStreetMap: usos del suelo, edificios y agua (ODbL), extracto 2026-11",
+  "ESA WorldCover 10 m 2021 (CC BY 4.0)",
+  "Edificios emblemáticos del visor (public/data/emblematicos.geojson)"
+ ],
+ "clases": [
+  {
+   "id": "bosque",
+   "nombre": "Bosque y matorral",
+   "color": "#2e7d32",
+   "ha": 546.8,
+   "pct": 25.41
+  },
+  {
+   "id": "parques",
+   "nombre": "Parques y jardines",
+   "color": "#8bc34a",
+   "ha": 75.3,
+   "pct": 3.5
+  },
+  {
+   "id": "empresas",
+   "nombre": "Zona empresarial",
+   "color": "#7e57c2",
+   "ha": 193.8,
+   "pct": 9.01
+  },
+  {
+   "id": "ciudad",
+   "nombre": "Ciudad (residencial y equipamientos)",
+   "color": "#ef8a3c",
+   "ha": 595.2,
+   "pct": 27.66
+  },
+  {
+   "id": "emblematicos",
+   "nombre": "Edificios emblemáticos",
+   "color": "#ffd600",
+   "ha": 1.1,
+   "pct": 0.05
+  },
+  {
+   "id": "agricola",
+   "nombre": "Agrícola",
+   "color": "#d4c35a",
+   "ha": 679.0,
+   "pct": 31.56
+  },
+  {
+   "id": "agua",
+   "nombre": "Río y zonas húmedas",
+   "color": "#29b6f6",
+   "ha": 17.8,
+   "pct": 0.83
+  },
+  {
+   "id": "otros",
+   "nombre": "Infraestructuras, obras y suelo desnudo",
+   "color": "#9e9e9e",
+   "ha": 42.7,
+   "pct": 1.98
+  }
+ ]
+}
